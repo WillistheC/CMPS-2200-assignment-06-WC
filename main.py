@@ -12,8 +12,18 @@ def shortest_shortest_path(graph, source):
       a dict where each key is a vertex and the value is a tuple of
       (shortest path weight, shortest path number of edges). See test case for example.
     """
-    ### TODO
-    pass
+    res = {}
+    heap = [(0, 0, source)]            # (weight, num_edges, vertex)
+    while heap:
+        weight, edges, u = heappop(heap)
+        if u in res:                   # already finalized with a better result
+            continue
+        res[u] = (weight, edges)
+        for v, w in graph.get(u, ()):
+            if v not in res:
+                heappush(heap, (weight + w, edges + 1, v))
+    return res
+                        
 
 def bfs_path(graph, source):
     """
