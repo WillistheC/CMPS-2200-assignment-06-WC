@@ -13,26 +13,35 @@ def shortest_shortest_path(graph, source):
       (shortest path weight, shortest path number of edges). See test case for example.
     """
     res = {}
-    heap = [(0, 0, source)]            # (weight, num_edges, vertex)
+    heap = [(0, 0, source)]         
     while heap:
-        weight, edges, u = heappop(heap)
-        if u in res:                   # already finalized with a better result
+        weight, edges, v = heappop(heap)
+        if v in res:  #already finalized
             continue
-        res[u] = (weight, edges)
-        for v, w in graph.get(u, ()):
-            if v not in res:
-                heappush(heap, (weight + w, edges + 1, v))
+        res[v] = (weight, edges)
+        for n, w in graph[v]:
+            if n not in res:
+                heappush(heap, (weight + w, edges + 1, n))
     return res
                         
-
 def bfs_path(graph, source):
     """
     Returns:
       a dict where each key is a vertex and the value is the parent of 
       that vertex in the shortest path tree.
     """
-    ###TODO
-    pass
+    res = {source: source}
+    queue = deque([source])
+    while queue:
+        v = queue.popleft()
+        for n in graph[v]:
+            if n in res:
+                continue
+            res[n] = v
+            queue.append(n)
+    del res[source] #adding and deleting since a vertex could point back to the source
+    return res
+
     
 def get_path(parents, destination):
     """
@@ -40,5 +49,8 @@ def get_path(parents, destination):
       The shortest path from the source node to this destination node 
       (excluding the destination node itself). See test_get_path for an example.
     """
-    ###TODO
-    pass
+    path = ''
+    while parents.get(destination) != None:
+        path = parents.get(destination) + path
+        destination = parents.get(destination)
+    return path
