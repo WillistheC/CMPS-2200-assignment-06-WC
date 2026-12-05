@@ -48,5 +48,8 @@ No, MMET could choose a combination of edges of weights 2-2-2-2-2 when there was
 
 - **4b. (3 pts)** Describe algorithm for next best MST.
 
+For each edge in the MST, remove it from the original tree and find the MST of that new tree
+
+Compare the new MSTs after removing each edge and choose the smallest
 
 - **4c. (2 pts)** What is the work of your algorithm?
