@@ -34,7 +34,7 @@ It is rounded down because it will not be an even integer if the last row is inc
 
 - **3c. (5 pts)** What is the work done by Dijkstra's algorithm using a $d$-ary heap?
 
-Since `delete-min` now has to find the min out of $d$ childrean leaves, adding an additonal factor resulting in $W(n) = O((E+d|V|)log|V|)
+Since `delete-min` now has to find the min out of $d$ childrean leaves, adding an additonal factor resulting in $W(n) = O((E+d|V|)log|V|)$
 
 - **3d. (6 pts)** What value of $d$ yields an overall running time of $O(|E|)$?
 
