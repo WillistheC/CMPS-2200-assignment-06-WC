@@ -31,6 +31,7 @@ It is rounded down because it will not be an even integer if the last row is inc
 
 `delete-min` removes a leaf in constant work, but has to make comparisons to find the min at each level as it swaps through; $W(n) = O(dlogn)$
 
+
 - **3c. (5 pts)** What is the work done by Dijkstra's algorithm using a $d$-ary heap?
 
 
