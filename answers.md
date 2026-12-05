@@ -38,6 +38,7 @@ Since `delete-min` now has to find the min out of $d$ childrean leaves, adding a
 
 - **3d. (6 pts)** What value of $d$ yields an overall running time of $O(|E|)$?
 
+The numder is $|E|/|V|$; the log bases in the algorithm are $d$, so the big $O$ simplifies out to $O(|E|)$
 
 **4. Spanning trees**
 
