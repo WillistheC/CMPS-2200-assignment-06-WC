@@ -11,7 +11,9 @@ Place all written answers from `assignment-06.md` here for easier grading.
 
 - **1b. (2 pts)** Work and span of `shortest_shortest_path`
 
-Iterating with constant work over $n$ verticies, $W(n) = O(n)$
+Iterating with constant work over $n$ vertices, $W(n) = O(n)$
+
+The longest dependent chain is the iterations over those $n$ vertices, $S(n) = O(n)$
 
 **3. Improving Dijkstra**
 
