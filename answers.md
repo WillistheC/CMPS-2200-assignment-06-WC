@@ -44,6 +44,7 @@ The numder is $|E|/|V|$; the log bases in the algorithm are $d$, so the big $O$ 
 
 - **4a. (3 pts)** Is a solution to MST guaranteed to be a solution to MMET?
 
+No, MMET could choose a combination of edges of weights 2-2-2-2-2 when there was an option of less total weight like 1-1-1-1-3
 
 - **4b. (3 pts)** Describe algorithm for next best MST.
 
