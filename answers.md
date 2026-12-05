@@ -53,3 +53,5 @@ For each edge in the MST, remove it from the original tree and find the MST of t
 Compare the new MSTs after removing each edge and choose the smallest
 
 - **4c. (2 pts)** What is the work of your algorithm?
+
+Our MST algorithm had a work of $O(|E|log|V|)$ since an MST has $V-1$ edges, and my algorithm finds an MST for all of them $W(n) = O(|V-1||E|log|V-1|)$
