@@ -20,6 +20,9 @@ The longest dependent chain is the iterations over those $n$ vertices, $S(n) = O
 - **3a. (4 pts)** What is the maximum
 depth of a $d$-ary heap?
 
+It is $log{_d}{V}$ rounded down
+
+It is rounded down because it will not be an even integer if the last row is incomplete, and the top counts as depth 0
 
 - **3b. (4 pts)** What is the work done by
 `delete-min` and `insert` operations in a $d$-ary heap?
